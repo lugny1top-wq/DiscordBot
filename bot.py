@@ -203,4 +203,4 @@ async def on_message(message):
 
 
 # ВСТАВЬ СВОЙ ТОКЕН СЮДА
-bot.run("MTUwNzA0ODM5ODY5ODcwOTEyNQ.G1ENMe.uM9EVLiqYF7cErbPrbAb6-TdZ3hgBM-rcNQvh4")
+bot.run("MTUwNzA0ODM5ODY5ODcwOTEyNQ.Gej_wp.I3YiCfAngoSKGsQ2LG_Ej_eh6ooKy6__1uwc9Y")
